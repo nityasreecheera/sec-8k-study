@@ -1,0 +1,8 @@
+# Keep only the final notebooks, reports and docs; data stays local (too big, and rebuildable)
+/*
+!/.gitignore
+!/README.md
+!/8.01/
+!/7.01/
+.ipynb_checkpoints/
+.DS_Store
